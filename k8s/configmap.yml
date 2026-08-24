@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: go-api-config
+
+data:
+  APP_ENV: "production"
+  LOG_ENV: "info"
